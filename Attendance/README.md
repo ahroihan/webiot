@@ -8,8 +8,15 @@ Aplikasi absensi atau kehadiran menggunakan teknik pengenalan wajah plus hikVisi
 <br>
 Bergabunglah dengan aplikasi Sistem Absensi Face webiot menggunakan aplikasi berbasis web, berikut beberapa penjelasan di bawah ini:
 <br>
-<embed src="https://drive.google.com/file/d/1spbYtqKXfNq-PnSy6Wlzg5DTwpu_xbwM/preview" width="100%" height="600px">
-https://drive.google.com/file/d/1spbYtqKXfNq-PnSy6Wlzg5DTwpu_xbwM/preview
+
+<embed src="[https://drive.google.com/file/d/1spbYtqKXfNq-PnSy6Wlzg5DTwpu_xbwM/preview](https://drive.google.com/file/d/1spbYtqKXfNq-PnSy6Wlzg5DTwpu_xbwM/preview)" width="100%" height="600px">
+
+Pedoman: https://drive.google.com/file/d/1spbYtqKXfNq-PnSy6Wlzg5DTwpu_xbwM/preview
+<br>
+<embed src="[https://drive.google.com/file/d/1spbYtqKXfNq-PnSy6Wlzg5DTwpu_xbwM/preview](https://drive.google.com/file/d/1CzTvgILfRurJzCk91mAkatvG93XLgCn6/preview)" width="100%" height="600px">
+
+Sertifikat HAKI = https://drive.google.com/file/d/1CzTvgILfRurJzCk91mAkatvG93XLgCn6/preview
+
 <br><br>
 
 ### WEBIoT
