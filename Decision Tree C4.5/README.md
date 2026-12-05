@@ -1,4 +1,4 @@
-<a href="https://github.com/ahroihan/webiot" target="_blank"><img src="https://webiot.id/iot.png" alt="WEBIoT.id" title="WEBIoT.id"></a>
+<a href="https://github.com/ahroihan/webiot" target="_blank"><img src="https://webiot.id/images/webiotid-slim.png" alt="WEBIOTID" title="WEBIOTID" style="width: 100px"></a>
 <br>
 
 # SIMULASI DECISION TREE C4.5
